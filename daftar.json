@@ -1,17 +1,21 @@
 {
- "versi": "4.1.0",
- "minApk": 8,
- "berkas": "delish-4.1.0.zip",
- "sha256": "e491636da675aae87d0cc7c53c017c20d7449eed84e45d88c508fe8a0f55330b",
+ "versi": "4.2.0",
+ "minApk": 9,
+ "berkas": "delish-4.2.0.zip",
+ "sha256": "b2d3f0c0c6cf05d1d16dc1503051ae50c76e50094bbb9a4e935bbcaf56acdd90",
  "catatan": [
-  "Tampilan baru, rencana produksi, dan login akun Delish."
+  "Tampilan baru etalase kue, asisten Tanya AI, foto produk dan katalog.",
+  "Belanja, stok bahan, stok kue, dan keuangan kini satu alur; biaya bahan terisi dari harga stok.",
+  "Cadangan otomatis, spreadsheet, dan pengingat ke Google Kalender atau WhatsApp."
  ],
  "apk": {
-  "kode": 8,
-  "versi": "4.1.0",
-  "url": "https://raw.githubusercontent.com/imaamabadi/delish-pembaruan/main/Delish-4.1.0.apk",
+  "kode": 9,
+  "versi": "4.2.0",
+  "url": "https://raw.githubusercontent.com/imaamabadi/delish-pembaruan/main/Delish-4.2.0.apk",
   "catatan": [
-   "Tampilan baru, rencana produksi, dan login akun Delish."
+   "Tampilan baru etalase kue, asisten Tanya AI, foto produk dan katalog.",
+   "Belanja, stok bahan, stok kue, dan keuangan kini satu alur; biaya bahan terisi dari harga stok.",
+   "Cadangan otomatis, spreadsheet, dan pengingat ke Google Kalender atau WhatsApp."
   ]
  }
 }
