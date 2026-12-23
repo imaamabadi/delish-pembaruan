@@ -6,3 +6,5 @@ Tempat aplikasi Delish mengambil versi barunya. Isinya hanya berkas aplikasi, ta
 - `delish-<versi>.zip`: isi aplikasi
 
 Aplikasi menolak berkas yang tanda tangannya tidak cocok. Jangan mengubah atau menghapus berkas di sini secara manual.
+
+Delish adalah aplikasi Android untuk mencatat pesanan, penjualan, stok, dan belanja usaha kue. [Kebijakan privasi](PRIVASI.md).
