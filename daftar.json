@@ -1,0 +1,17 @@
+{
+ "versi": "4.1.0",
+ "minApk": 8,
+ "berkas": "delish-4.1.0.zip",
+ "sha256": "e491636da675aae87d0cc7c53c017c20d7449eed84e45d88c508fe8a0f55330b",
+ "catatan": [
+  "Tampilan baru, rencana produksi, dan login akun Delish."
+ ],
+ "apk": {
+  "kode": 8,
+  "versi": "4.1.0",
+  "url": "https://raw.githubusercontent.com/imaamabadi/delish-pembaruan/main/Delish-4.1.0.apk",
+  "catatan": [
+   "Tampilan baru, rencana produksi, dan login akun Delish."
+  ]
+ }
+}
