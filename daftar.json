@@ -1,17 +1,21 @@
 {
- "versi": "4.2.1",
+ "versi": "4.2.2",
  "minApk": 9,
- "berkas": "delish-4.2.1.zip",
- "sha256": "bcf98932cc7c1cc48d85fe89e3d08842748202da1546d57e8eba953d2f941327",
+ "berkas": "delish-4.2.2.zip",
+ "sha256": "42339b69faf3b8854ee8cde31da92fd0cb06c31422693849369f8354f9743b85",
  "catatan": [
-  "Cukup sekali masuk dengan Google untuk email bank, spreadsheet, dan kalender."
+  "Halaman lebih ringkas: daftar bisa dicari, disaring, dan dibagi per halaman.",
+  "Rekapan Transaksi dan Uang dikelompokkan per hari.",
+  "Sambungan Google lebih rapi saat diputus atau ganti akun."
  ],
  "apk": {
   "kode": 9,
   "versi": "4.2.0",
   "url": "https://raw.githubusercontent.com/imaamabadi/delish-pembaruan/main/Delish-4.2.0.apk",
   "catatan": [
-   "Cukup sekali masuk dengan Google untuk email bank, spreadsheet, dan kalender."
+   "Halaman lebih ringkas: daftar bisa dicari, disaring, dan dibagi per halaman.",
+   "Rekapan Transaksi dan Uang dikelompokkan per hari.",
+   "Sambungan Google lebih rapi saat diputus atau ganti akun."
   ]
  }
 }
