@@ -1,21 +1,17 @@
 {
- "versi": "4.2.2",
+ "versi": "4.2.3",
  "minApk": 9,
- "berkas": "delish-4.2.2.zip",
- "sha256": "42339b69faf3b8854ee8cde31da92fd0cb06c31422693849369f8354f9743b85",
+ "berkas": "delish-4.2.3.zip",
+ "sha256": "646149bf5747e90134db7e4cf6b6ba689ba68705ff317ab1ccfe27d113788aca",
  "catatan": [
-  "Halaman lebih ringkas: daftar bisa dicari, disaring, dan dibagi per halaman.",
-  "Rekapan Transaksi dan Uang dikelompokkan per hari.",
-  "Sambungan Google lebih rapi saat diputus atau ganti akun."
+  "Patungan bisa menggabungkan beberapa nota dalam satu tabel, dengan pajak dan layanan dihitung per nota."
  ],
  "apk": {
-  "kode": 9,
-  "versi": "4.2.0",
-  "url": "https://raw.githubusercontent.com/imaamabadi/delish-pembaruan/main/Delish-4.2.0.apk",
+  "kode": 10,
+  "versi": "4.2.3",
+  "url": "https://raw.githubusercontent.com/imaamabadi/delish-pembaruan/main/Delish-4.2.3.apk",
   "catatan": [
-   "Halaman lebih ringkas: daftar bisa dicari, disaring, dan dibagi per halaman.",
-   "Rekapan Transaksi dan Uang dikelompokkan per hari.",
-   "Sambungan Google lebih rapi saat diputus atau ganti akun."
+   "Patungan bisa menggabungkan beberapa nota dalam satu tabel, dengan pajak dan layanan dihitung per nota."
   ]
  }
 }
