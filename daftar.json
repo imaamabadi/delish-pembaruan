@@ -1,19 +1,17 @@
 {
- "versi": "4.2.4",
+ "versi": "4.2.5",
  "minApk": 9,
- "berkas": "delish-4.2.4.zip",
- "sha256": "723f1699b6b952ae2ceb9cf5f8f5d496923a772f92b02d662050f0e051085d19",
+ "berkas": "delish-4.2.5.zip",
+ "sha256": "3fa7301dc6b9de41b302cfa90f6f583188451534832bef4d916e81932ee296a5",
  "catatan": [
-  "Resep dari AI: jumlah hasil per potong dan modalnya lebih tepat, dan bisa diubah.",
-  "Patungan: tanda Lunas hilang bila jumlahnya berubah, dan gambar banyak nota lebih mudah dibaca."
+  "Pajak dan layanan di foto struk lebih banyak yang terbaca, dan selisihnya bisa dicatat sebagai pajak."
  ],
  "apk": {
   "kode": 10,
   "versi": "4.2.3",
   "url": "https://raw.githubusercontent.com/imaamabadi/delish-pembaruan/main/Delish-4.2.3.apk",
   "catatan": [
-   "Resep dari AI: jumlah hasil per potong dan modalnya lebih tepat, dan bisa diubah.",
-   "Patungan: tanda Lunas hilang bila jumlahnya berubah, dan gambar banyak nota lebih mudah dibaca."
+   "Pajak dan layanan di foto struk lebih banyak yang terbaca, dan selisihnya bisa dicatat sebagai pajak."
   ]
  }
 }
