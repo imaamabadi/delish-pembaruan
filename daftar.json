@@ -1,17 +1,19 @@
 {
- "versi": "4.2.3",
+ "versi": "4.2.4",
  "minApk": 9,
- "berkas": "delish-4.2.3.zip",
- "sha256": "646149bf5747e90134db7e4cf6b6ba689ba68705ff317ab1ccfe27d113788aca",
+ "berkas": "delish-4.2.4.zip",
+ "sha256": "723f1699b6b952ae2ceb9cf5f8f5d496923a772f92b02d662050f0e051085d19",
  "catatan": [
-  "Patungan bisa menggabungkan beberapa nota dalam satu tabel, dengan pajak dan layanan dihitung per nota."
+  "Resep dari AI: jumlah hasil per potong dan modalnya lebih tepat, dan bisa diubah.",
+  "Patungan: tanda Lunas hilang bila jumlahnya berubah, dan gambar banyak nota lebih mudah dibaca."
  ],
  "apk": {
   "kode": 10,
   "versi": "4.2.3",
   "url": "https://raw.githubusercontent.com/imaamabadi/delish-pembaruan/main/Delish-4.2.3.apk",
   "catatan": [
-   "Patungan bisa menggabungkan beberapa nota dalam satu tabel, dengan pajak dan layanan dihitung per nota."
+   "Resep dari AI: jumlah hasil per potong dan modalnya lebih tepat, dan bisa diubah.",
+   "Patungan: tanda Lunas hilang bila jumlahnya berubah, dan gambar banyak nota lebih mudah dibaca."
   ]
  }
 }
