@@ -1,17 +1,19 @@
 {
- "versi": "4.2.5",
+ "versi": "4.2.6",
  "minApk": 9,
- "berkas": "delish-4.2.5.zip",
- "sha256": "3fa7301dc6b9de41b302cfa90f6f583188451534832bef4d916e81932ee296a5",
+ "berkas": "delish-4.2.6.zip",
+ "sha256": "dd937015c08daddba1044f2bd32aa25972c559a7854fa7ea7d5bfe4791fe4dc3",
  "catatan": [
-  "Pajak dan layanan di foto struk lebih banyak yang terbaca, dan selisihnya bisa dicatat sebagai pajak."
+  "Menu Master: pilih kue yang dijual, layar lain hanya menampilkan yang dipakai.",
+  "Harga bahan cukup diisi sekali di Master, modal semua kue ikut terhitung."
  ],
  "apk": {
   "kode": 10,
   "versi": "4.2.3",
   "url": "https://raw.githubusercontent.com/imaamabadi/delish-pembaruan/main/Delish-4.2.3.apk",
   "catatan": [
-   "Pajak dan layanan di foto struk lebih banyak yang terbaca, dan selisihnya bisa dicatat sebagai pajak."
+   "Menu Master: pilih kue yang dijual, layar lain hanya menampilkan yang dipakai.",
+   "Harga bahan cukup diisi sekali di Master, modal semua kue ikut terhitung."
   ]
  }
 }
